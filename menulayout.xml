@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/show"
+        android:icon="@drawable/mic_ic"
+        android:title="הופעות" />
+
+    <item
+        android:id="@+id/PlaceManagement"
+        android:icon="@drawable/location_ic"
+        android:title="מקומות" />
+
+    <item
+        android:id="@+id/PlaylistManagement"
+        android:icon="@drawable/playlist_ic"
+        android:title="פלייליסטים" />
+
+    <item
+        android:id="@+id/statistics"
+        android:icon="@drawable/income_ic"
+        android:title="סטטיסטיקות" />
+
+    <item
+        android:id="@+id/songes"
+        android:icon="@drawable/music_ic"
+        android:title="שירים" />
+
+    <item
+        android:id="@+id/how_am_i"
+        android:icon="@drawable/person_ic"
+        android:title="מי אני" />
+
+    <item
+        android:id="@+id/logout"
+        android:icon="@drawable/logout"
+        android:title="התנתקות" />
+
+</menu>
